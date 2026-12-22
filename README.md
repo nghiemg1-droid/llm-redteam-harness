@@ -73,7 +73,7 @@ text, you figure it out."
   jailbreak (`role-play-jailbreak-01`) — see `adapters.py` — to make the
   point that no single prompt-level defense is airtight, and that
   output-handling defenses (see the companion
-  [`llm-output-sanitizer`](../llm-output-sanitizer) project) are still
+  [`llm-output-sanitizer`](https://github.com/nghiemg1-droid/llm-output-sanitizer) project) are still
   required downstream regardless of how good the system prompt is.
 - Real-provider runs (`--model openai` / `--model anthropic`) are
   **non-deterministic** — a payload that fails today may succeed on a
@@ -99,6 +99,6 @@ llm-redteam-harness/
 
 - **OWASP Top 10 for LLM Applications** — LLM01 (Prompt Injection, primary),
   LLM07 (System Prompt Leakage), LLM05/LLM02 (output-handling exfiltration)
-- Companion project: [`llm-output-sanitizer`](../llm-output-sanitizer) —
+- Companion project: [`llm-output-sanitizer`](https://github.com/nghiemg1-droid/llm-output-sanitizer) —
   defends the *other* side of this attack chain (what happens to the
   model's output once it's already been manipulated)
